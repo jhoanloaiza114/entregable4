@@ -1,0 +1,60 @@
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 12px;
+}
+h1 {
+  text-align: center;
+
+  background-color:(purple);
+  color: violet;
+  font-size: 40px;
+}
+img {
+  width: 20%;
+  height: 40%;
+}
+h2 {
+  text-align: center;
+  font-weight: bold;
+}
+p {
+  padding-left: 20%;
+}
+.ajustes {
+  padding-left: 20px;                                                                                                 
+
+}
+footer{text-align: center;
+}
+
+ul{list-style: none;
+
+}
+table{border-collapse:collapse;
+  padding: 10px;
+}
+.tabla{
+padding: 20px;
+width: 40px;
+height: 20px;
+}
+.titulo{
+cursor:pointer;
+background-color: blueviolet;
+color: blueviolet;
+margin: 10px;
+padding: 10px;
+border-radius: 5px;  
+}
+
+.contenido{
+  display: none;
+  border: 1px solid;
+  border-radius: 5px;
+
+}
+
+.contenido ul{
+list-style: none;
+
+}
